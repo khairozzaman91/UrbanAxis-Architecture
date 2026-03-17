@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  /* Page / Background */
+  --bg-page: #f9fafb; /* gray-50 */
+
+  /* Navbar / Header */
+  --navbar-bg: #2563eb; /* blue-600 */
+  --navbar-text: #ffffff; /* white */
+  --navbar-hover: #fde047; /* yellow-300 */
+
+  /* Card / Article / Main Content */
+  --card-bg: #ffffff; /* white */
+  --card-text: #374151; /* gray-700 */
+  --card-shadow: 0 4px 6px rgba(0,0,0,0.1); /* shadow-md */
+  --card-hover: #3b82f6; /* blue-500 */
+
+  /* Buttons */
+  --btn-primary-bg: #3b82f6; /* blue-500 */
+  --btn-primary-text: #ffffff; /* white */
+  --btn-primary-hover: #2563eb; /* blue-600 */
+
+  --btn-secondary-bg: #e5e7eb; /* gray-200 */
+  --btn-secondary-text: #374151; /* gray-700 */
+
+  --btn-danger-bg: #ef4444; /* red-500 */
+  --btn-danger-text: #ffffff;
+  --btn-danger-hover: #dc2626; /* red-600 */
+
+  /* Footer */
+  --footer-bg: #1f2937; /* gray-800 */
+  --footer-text: #e5e7eb; /* gray-200 */
+
+  /* Accents / Highlights */
+  --accent-yellow: #fde047; /* yellow-300 */
+  --accent-fuchsia: #f472b6; /* fuchsia-400 */
+  --accent-green: #22c55e; /* green-500 */
+  --link-hover: #60a5fa; /* blue-400 */
+}
+
+* {
+  @apply box-border;
+}
+
+.sha{
+    background-color: var(--bg-page);
+    /* x-offset y-offset blur color */
+    box-shadow: 2px 2px 8px black;
+}
